@@ -4,8 +4,6 @@
 * ETL routines are written using Spring Batch.
 * WSDL and XSD contracts are available.
 * Swagger definitions are available.
-* SOAP services are generated using CXF.
-* REST services are generated using JAX-RS.
 * Code is built with Gradle.
 
 ## Database
@@ -20,6 +18,20 @@ Java 8 is required for development.
 
 Having [Gradle](https://gradle.org/gradle-download/) installed locally is advised, but not required. For the purpose of this documentation, whenever a command starting with `gradle` is found, the `gradle` part could be replaced with `./gradlew` for people who decide on using Gradle Wrapper present in the repository, instead of installing Gradle.
 
+## (Optional) Local MediaWiki instances
+Optionally, a local MediaWiki installations, a software that Memory Alpha and Memory Beta uses, could be used to speed up development.
+
+PHP, MySQL (recommended, but other databases could probably be used) will be required.
+
+MediaWiki installation is documented [here](https://www.mediawiki.org/wiki/Manual:Installation_guide). Two copies od MediaWiki are required, one for Memory Alpha, and one for Memory Beta.
+
+Next, download XML dumps from [Memory Alpha](http://memory-alpha.wikia.com/wiki/Special:Statistics) and  [Memory Alpha](http://memory-beta.wikia.com/wiki/Special:Statistics). 
+
+Importing XML dumps is documented [here](https://www.mediawiki.org/wiki/Manual:Importing_XML_dumps).
+
+Edit `server/src/main/resources/application-source.properties` so that `source.mediaWiki.memoryAlphaEn.apiUrl` points
+to your copy of Memory Alpha, and `source.mediaWiki.memoryBetaEn.apiUrl` points to your copy of Memory Beta.
+
 ## Running for the first time
 Some of the project code is generated, namely mappers, SOAP entities and services using CXF, and REST entities and services using Swagger. Therefore, before expecting project to work in a IDE, run:
 
@@ -27,4 +39,6 @@ Some of the project code is generated, namely mappers, SOAP entities and service
 gradle clean assemble
 ```
 
-After that, it should be possible to start developement.
+Then, copy `src/main/resources/source/application-source.properties` a one directory higher, so it's at `server/src/main/resources/application-source.properties`.
+
+After that, it should be possible to start developement. Do so by running `server/src/main/java/com/cezarykluczynski/stapi/server/Application.java` in your IDE.
