@@ -15,7 +15,7 @@ Once this is done, [[configuration|configure]] a datasource, a basic information
 ## Data
 When database is set, data should be loaded to the empty database. This is done automatically when application is first started.
 
-You have to move data sources configuration to the right location. Minimum is copying `server/src/main/resources/source/application-source.properties` a one directory higher, so it's at `server/src/main/resources/application-source.properties`.
+You have to move data sources configuration to the right location. Minimum is copying `server/src/main/resources/source/application-source.properties` one directory higher, so it's at `server/src/main/resources/application-source.properties`.
 
 To start application, use the following command:
 ```sh
