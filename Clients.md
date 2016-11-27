@@ -1,0 +1,1 @@
+This page lists all clients that can connect to STAPI. Currently, only a basic Java client can be built from sources.
