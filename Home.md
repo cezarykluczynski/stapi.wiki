@@ -13,7 +13,7 @@ STAPI, a Star Trek API, is an attempt to create public Star Trek API, similar to
 * [[Basic setup]]
 
 ### For developers wanting to contribute
-* [[Development environment]] - what is needed to run STAPI locally
+* [[Development]] - how to run STAPI locally
 * [[Configuration]] - what could be configured using properties
 * [[Architecture overview]]
 * [[Code conventions]]
