@@ -23,4 +23,4 @@ To start application, use the following command:
 Loading data could take a couple of hours, but is a one-time process.
 
 ## More
-To learn more about the other options, see [[development environment]].
+To learn more about the other options, see [[development]].
