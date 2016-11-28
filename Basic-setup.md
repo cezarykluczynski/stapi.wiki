@@ -19,7 +19,7 @@ You have to move data sources configuration to the right location. Minimum is co
 
 To start application, use the following command:
 ```sh
-./gradlew clean assemble && ./gradlew bootRun
+./gradlew bootRun
 ```
 
 Loading data could take a couple of hours, but is a one-time process.
