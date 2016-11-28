@@ -33,7 +33,7 @@ Edit `server/src/main/resources/application-source.properties` so that `source.m
 to your copy of Memory Alpha, and `source.mediaWiki.memoryBetaEn.apiUrl` points to your copy of Memory Beta.
 
 ## Running for the first time
-Some of the project code is generated, namely mappers, SOAP entities and services using CXF, and REST entities and services using Swagger. Therefore, before expecting project to work in a IDE, run:
+Some of the project code is generated, namely mappers, SOAP entities and services using CXF, REST entities and services using Swagger, and static JPA metamodel. Therefore, before expecting project to work in a IDE, run:
 
 ```sh
 gradle clean assemble
