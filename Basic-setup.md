@@ -10,7 +10,7 @@ You will need a copy of one of the tested database engines. When database engine
 
 **Important note:** when creating database, charset must be set to UTF-8.
 
-Once this is done, [[configuration|configure]] a datasource, a basic information of what database are you using, and where it is located. Copy file application-db.properties from either `server/src/main/resources/database/postgres` or from `server/src/main/resources/database/oracle`, and change password, user name, and, optionally URL (the default URL matches the defaults ports for both PostgreSQL and Oracle DB).
+Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy file application-db.properties from either `server/src/main/resources/database/postgres` or from `server/src/main/resources/database/oracle`, and change password, user name, and, optionally URL (the default URL matches the defaults ports for both PostgreSQL and Oracle DB).
 
 ## Data
 When database is set, data should be loaded to the empty database. This is done automatically when application is first started.
