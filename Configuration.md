@@ -23,7 +23,7 @@ Profiles **default, db, source** should always be on.
 ### Sources
 * **source.mediaWiki.memoryAlphaEn.apiUrl** - URL of Memory Alpha API, or it's local fork.
 * **source.mediaWiki.memoryBetaEn.apiUrl** - URL of Memory Beta API, or it's local fork.
-For the remaining properties, see [[common properties section|configuration#common properties for all MediaWiki sources]].
+For the remaining properties, see [[common properties section|configuration#common-properties-for-all-mediawiki-sources]].
 
 #### Common properties for all MediaWiki sources
 All MediaWiki sources share common properties:
