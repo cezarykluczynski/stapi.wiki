@@ -11,6 +11,7 @@ The overall progress of STAPI can be determined by the number of entities that a
 - [ ] Episodes
 
 ### To do
+- [ ] Movies
 - [ ] Planets
 - [ ] Star systems
 - [ ] Comics
@@ -41,3 +42,4 @@ The overall progress of STAPI can be determined by the number of entities that a
 - [ ] Video games
 - [ ] Conflicts
 - [ ] Stations
+
