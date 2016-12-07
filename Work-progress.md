@@ -1,17 +1,16 @@
 The overall progress of STAPI can be determined by the number of entities that are already developed. This page lists them.
 
-
 ### Done
 - [x] Series
 - [x] Performers
 - [x] Staff
+- [x] Characters
+- [x] Episodes
 
 ### In progress
-- [ ] Characters
-- [ ] Episodes
+- [ ] Movies
 
 ### To do
-- [ ] Movies
 - [ ] Planets
 - [ ] Star systems
 - [ ] Comics
