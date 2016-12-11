@@ -28,5 +28,12 @@ For the remaining properties, see [[common properties section|configuration#comm
 #### Common properties for all MediaWiki sources
 All MediaWiki sources share common properties:
 * **source.mediawiki.XXX.minimalInterval** - minimal interval of requests. Default to **auto**. Could be either **auto** or number of milliseconds. If set to **auto**, it will be 0 for local fork, and one second for Wikia's wiki.
-* **source.mediaWiki.XXX.logPostpones** - should the fact that API request was postponed be logged. Default to **false**'.
+* **source.mediaWiki.XXX.logPostpones** - should the fact that API request was postponed be logged. Default to **false**.
 * **source.mediaWiki.XXX.intervalCalculationStrategy** - how should the interval between requests be calculated. Possible values are **FROM_BEFORE_SEND**, and **FROM_AFTER_RECEIVED**. **FROM_BEFORE_SEND** means that the interval will be calculated from before the request was send, and another request will be send, for example, 1000 milliseconds after the last one was send. **FROM_AFTER_RECEIVED** means that the interval will be calculated from after the response was received, and another request will be send, for example, 1000 milliseconds after the last response was received.
+
+### Steps configuration
+Every can be configured in a similar manner. All steps share the same properties:
+
+* **step.XXX.enabled=true** - whether or not this step is turned on. When step is turned off, step reader is provided with an empty list of objects to process, and, as a result, step is marked as completed immediately.
+* **step.XXX.commitInterval=50** - how ofter should the resulting entities be saved. Commit interval 1, when found, should not be changed, because steps that have it were not tested with higher intervals. Steps with commit interval higher than 1 could be tuned. 
+* **step.XXX.order=1** - order in which steps are executed. Currently not used, but validated  - no duplicated ordee values are allowed.
