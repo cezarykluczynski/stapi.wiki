@@ -15,7 +15,7 @@ Once this is done, [[configure|configuration]] a datasource, a basic information
 ## Data
 When database is set, data should be loaded to the empty database. This is done automatically when application is first started.
 
-You have to move data sources configuration to the right location. Minimum is copying `server/src/main/resources/source/application-source.properties` one directory higher, so it's at `server/src/main/resources/application-source.properties`.
+You have to move data sources configuration to the right location. Minimum is copying `server/src/main/resources/source/application-source.properties` one directory higher, to `server/src/main/resources/application-source.properties`.
 
 To start application, use the following command:
 ```sh
@@ -23,6 +23,9 @@ To start application, use the following command:
 ```
 
 Loading data could take a couple of hours, but is a one-time process.
+
+## ETL steps configuration
+For ETL to work, you should copy `server/src/main/resources/etl/application-etl.properties` one directory higher, to `server/src/main/resources/application-etl.properties`.
 
 ## More
 To learn more about the other options, see [[development]].
