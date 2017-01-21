@@ -6,26 +6,19 @@ STAPI could be run by anyone, using resources found free on the internet. Some t
 ## Database
 STAPI was tested with Oracle Express Edition 11g, and with PostgreSQL 9.4.
 
-You will need a copy of one of the tested database engines. When database engine is installed, create new database using a tool of choice, for example, SQL Developer for Oracle, and PG Admin for PostgreSQL.
+You will need a copy of one of the tested database engines. When database engine is installed, create new database using a tool of choice, for example, SQL Developer for Oracle, or PG Admin for PostgreSQL.
 
 **Important note:** when creating database, charset must be set to UTF-8.
 
-Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy file application-db.properties from either `server/src/main/resources/database/postgres` or from `server/src/main/resources/database/oracle`, and change password, user name, and, optionally URL (the default URL matches the defaults ports for both PostgreSQL and Oracle DB).
+Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy sections #Database, #ETL, and #Sources, from application-stapi.properties into newly created application-stapi-custom.properties file, in the same directory. By default, Oracle properties are active, and PostgreSQL properties are commented out.
 
 ## Data
-When database is set, data should be loaded to the empty database. This is done automatically when application is first started.
-
-You have to move data sources configuration to the right location. Minimum is copying `server/src/main/resources/source/application-source.properties` one directory higher, to `server/src/main/resources/application-source.properties`.
+When database is set, data should be loaded to the empty database. This is done automatically when application is first started. Loading data could take a couple of hours, but is a one-time process.
 
 To start application, use the following command:
 ```sh
 ./gradlew bootRun
 ```
-
-Loading data could take a couple of hours, but is a one-time process.
-
-## ETL steps configuration
-For ETL to work, you should copy `server/src/main/resources/etl/application-etl.properties` one directory higher, to `server/src/main/resources/application-etl.properties`.
 
 ## More
 To learn more about the other options, see [[development]].
