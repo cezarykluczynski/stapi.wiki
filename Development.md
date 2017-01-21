@@ -39,6 +39,4 @@ Some of the project code is generated, namely mappers, SOAP entities and service
 gradle clean assemble
 ```
 
-Then, copy `src/main/resources/source/application-source.properties` a one directory higher, so it's at `server/src/main/resources/application-source.properties`.
-
 After that, it should be possible to start developement. Do so by running `server/src/main/java/com/cezarykluczynski/stapi/server/Application.java` in your IDE.
