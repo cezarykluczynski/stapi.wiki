@@ -9,8 +9,7 @@ The overall progress of STAPI can be determined by the number of entities that a
 - [x] Movies
 
 ### In progress
-- [ ] Planets
-- [ ] Star systems
+- [ ] Astronomical objects
 
 ### To do
 - [ ] Comics
