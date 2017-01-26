@@ -10,7 +10,7 @@ You will need a copy of one of the tested database engines. When database engine
 
 **Important note:** when creating database, charset must be set to UTF-8.
 
-Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy sections #Database, #ETL, and #Sources, from application-stapi.properties into newly created application-stapi-custom.properties file, in the same directory. By default, Oracle properties are commented out, and PostgreSQL properties are active.
+Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy sections #Database, #ETL, and #Sources, from application.properties into newly created application-custom.properties file, in the same directory. By default, Oracle properties are commented out, and PostgreSQL properties are active.
 
 ## Data
 When database is set, data should be loaded to the empty database. This is done automatically when application is first started. Loading data could take a couple of hours, but is a one-time process.
