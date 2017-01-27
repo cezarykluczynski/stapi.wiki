@@ -15,5 +15,6 @@ STAPI, a Star Trek API, is an attempt to create public Star Trek API, similar to
 ### For developers wanting to contribute
 * [[Development]] - how to run STAPI locally
 * [[Configuration]] - what could be configured using properties
+* [[Gradle tasks]] - custom Gradle task list
 * [[Architecture overview]]
 * [[Code conventions]]
