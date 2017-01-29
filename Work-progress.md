@@ -8,15 +8,15 @@ The overall progress of STAPI can be determined by the number of entities that a
 - [x] Episodes
 - [x] Movies
 - [x] Astronomical objects
+- [x] Companies
 
 ### In progress
-- [ ] Companies
-
-### To do
 - [ ] Comics
 - [ ] Comic collections
 - [ ] Comic series
 - [ ] Comic strips
+
+### To do
 - [ ] Technology
 - [ ] Novels
 - [ ] Novel series
