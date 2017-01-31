@@ -11,12 +11,12 @@ The overall progress of STAPI can be determined by the number of entities that a
 - [x] Companies
 
 ### In progress
-- [ ] Comics
-- [ ] Comic collections
 - [ ] Comic series
-- [ ] Comic strips
 
 ### To do
+- [ ] Comics
+- [ ] Comic strips
+- [ ] Comic collections
 - [ ] Technology
 - [ ] Novels
 - [ ] Novel series
