@@ -17,29 +17,28 @@ The overall progress of STAPI can be determined by the number of entities that a
 - [ ] Comics
 - [ ] Comic strips
 - [ ] Comic collections
-- [ ] Technology
-- [ ] Novels
-- [ ] Novel series
 - [ ] Species
+- [ ] Governments
+- [ ] Technology
+- [ ] Novel series
+- [ ] Novels
+- [ ] Reference books
+- [ ] RPG books
 - [ ] Food
 - [ ] Occupations
-- [ ] Starships
 - [ ] Starship classes
+- [ ] Starships
 - [ ] Weapons
 - [ ] Chemical compounds
 - [ ] Animals
 - [ ] Elements
-- [ ] Governments
-- [ ] Magazines
 - [ ] Magazine series
+- [ ] Magazines
 - [ ] Military conflicts
 - [ ] Ranks
-- [ ] Reference books
-- [ ] RPG books
 - [ ] Soundtracks
 - [ ] Trading cards
 - [ ] Video
 - [ ] Video games
 - [ ] Conflicts
 - [ ] Stations
-
