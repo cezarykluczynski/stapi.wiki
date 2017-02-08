@@ -13,9 +13,9 @@ The overall progress of STAPI can be determined by the number of entities that a
 
 ### In progress
 - [ ] Comics
-- [ ] Comic strips
 
 ### To do
+- [ ] Comic strips
 - [ ] Comic collections
 - [ ] Species
 - [ ] Governments
