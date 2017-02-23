@@ -1,44 +1,48 @@
 The overall progress of STAPI can be determined by the number of entities that are already developed. This page lists them.
 
+Legend:
+- **(R)** - real world-related entity
+- **(U)** - universe-related entity
+
 ### Done
-- [x] Series
-- [x] Performers
-- [x] Staff
-- [x] Characters
-- [x] Episodes
-- [x] Movies
-- [x] Astronomical objects
-- [x] Companies
-- [x] Comic series
-- [x] Comics
-- [x] Comic strips
+- [x] Series **(R)**
+- [x] Performers **(R)**
+- [x] Staff **(R)**
+- [x] Characters **(U)**
+- [x] Episodes **(R)**
+- [x] Movies **(R)**
+- [x] Astronomical objects **(U)**
+- [x] Companies **(R)**
+- [x] Comic series **(R)**
+- [x] Comics **(R)**
+- [x] Comic strips **(R)**
 
 ### In progress
-- [ ] Comic collections
+- [ ] Comic collections **(R)**
 
 ### To do
-- [ ] Species
-- [ ] Governments
-- [ ] Technology
-- [ ] Novel series
-- [ ] Novels
-- [ ] Reference books
-- [ ] RPG books
-- [ ] Food
-- [ ] Occupations
-- [ ] Starship classes
-- [ ] Starships
-- [ ] Weapons
-- [ ] Chemical compounds
-- [ ] Animals
-- [ ] Elements
-- [ ] Magazine series
-- [ ] Magazines
-- [ ] Military conflicts
-- [ ] Ranks
-- [ ] Soundtracks
-- [ ] Trading cards
-- [ ] Video
-- [ ] Video games
-- [ ] Conflicts
-- [ ] Stations
+- [ ] Species **(U)**
+- [ ] Governments **(U)**
+- [ ] Technology **(U)**
+- [ ] Novel series **(R)**
+- [ ] Novels **(R)**
+- [ ] Reference books **(R)**
+- [ ] RPG books **(R)**
+- [ ] Food **(U)**
+- [ ] Occupations **(U)**
+- [ ] Starship classes **(U)**
+- [ ] Starships **(U)**
+- [ ] Weapons **(U)**
+- [ ] Chemical compounds **(U)**
+- [ ] Animals **(U)**
+- [ ] Elements **(U)**
+- [ ] Magazine series **(R)**
+- [ ] Magazines **(R)**
+- [ ] Military conflicts **(U)**
+- [ ] Ranks **(U)**
+- [ ] Soundtracks **(R)**
+- [ ] Trading cards **(R)**
+- [ ] Video **(R)**
+- [ ] Video games **(R)**
+- [ ] Conflicts **(U)**
+- [ ] Stations **(U)**
