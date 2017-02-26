@@ -16,12 +16,12 @@ Legend:
 - [x] Comic series **(R)**
 - [x] Comics **(R)**
 - [x] Comic strips **(R)**
+- [x] Comic collections **(R)**
 
 ### In progress
-- [ ] Comic collections **(R)**
+- [ ] Species **(U)**
 
 ### To do
-- [ ] Species **(U)**
 - [ ] Governments **(U)**
 - [ ] Technology **(U)**
 - [ ] Novel series **(R)**
