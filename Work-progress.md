@@ -17,12 +17,12 @@ Legend:
 - [x] Comics **(R)**
 - [x] Comic strips **(R)**
 - [x] Comic collections **(R)**
+- [x] Species **(U)**
 
 ### In progress
-- [ ] Species **(U)**
+- [ ] Organizations **(U)**
 
 ### To do
-- [ ] Governments **(U)**
 - [ ] Technology **(U)**
 - [ ] Novel series **(R)**
 - [ ] Novels **(R)**
@@ -46,3 +46,4 @@ Legend:
 - [ ] Video games **(R)**
 - [ ] Conflicts **(U)**
 - [ ] Stations **(U)**
+- [ ] Locations **(U)** 
