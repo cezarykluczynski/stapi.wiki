@@ -18,12 +18,12 @@ Legend:
 - [x] Comic strips **(R)**
 - [x] Comic collections **(R)**
 - [x] Species **(U)**
+- [x] Organizations **(U)**
 
 ### In progress
-- [ ] Organizations **(U)**
+- [ ] Technology **(U)**
 
 ### To do
-- [ ] Technology **(U)**
 - [ ] Novel series **(R)**
 - [ ] Novels **(R)**
 - [ ] Reference books **(R)**
