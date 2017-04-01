@@ -21,14 +21,13 @@ Legend:
 - [x] Organizations **(U)**
 
 ### In progress
-- [ ] Technology **(U)**
+- [ ] Food **(U)**
 
 ### To do
 - [ ] Novel series **(R)**
 - [ ] Novels **(R)**
 - [ ] Reference books **(R)**
 - [ ] RPG books **(R)**
-- [ ] Food **(U)**
 - [ ] Occupations **(U)**
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
