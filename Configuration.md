@@ -11,6 +11,7 @@ The following profiles can be turned on and off for different effects:
 
 * **etl** - when profile is present, ETL routines will execute the first time application is started. When profile is not present, it is assumed that the database state is right, which might or might not be true.
 * **genderize** - whether or not connect to [Genderize.io](https://genderize.io/). When profile is present, connection would be made, and gender of real people will be decided upon responses from this API. If it is not gender accuracy that's currently important, it is advised that this profile be not present. Genderize.io offers 1000 free request a day, a number that could be exceeded when multiple tests are run, but a number well bellow what is needed for single datafeed, which required 150 to 200 API requests to Genderize.io.
+* **apiThrottle** - whether the API should be throttled. When enabled, throttling is performed according to settings from the [[throttle configuration|configuration#throttle-configuration]]. If not enabled, no throttle is performed.
 
 Profiles **default, db, source** should always be on.
 
@@ -36,4 +37,10 @@ Every can be configured in a similar manner. All steps share the same properties
 
 * **step.XXX.enabled=true** - whether or not this step is turned on. When step is turned off, step reader is provided with an empty list of objects to process, and, as a result, step is marked as completed immediately.
 * **step.XXX.commitInterval=50** - how ofter should the resulting entities be saved. Commit interval 1, when found, should not be changed, because steps that have it were not tested with higher intervals. Steps with commit interval higher than 1 could be tuned. 
-* **step.XXX.order=1** - order in which steps are executed. Currently not used, but validated  - no duplicated ordee values are allowed.
+* **step.XXX.order=1** - order in which steps are executed. Currently not used, but validated  - no duplicated order values are allowed.
+
+### Throttle configuration
+* **throttle.ipAddressHourlyLimit=100** - how much request can an IP do every hour. Default to 100.
+
+### Cache configuration
+* **cache.cachingStrategyType** - default strategy for caching read-only database queries. Possible values are **NO_CACHE**, **CACHE_ALL**, and **CACHE_FULL_ENTITIES**. The first two are self-explanatory. **CACHE_FULL_ENTITIES** will cache only results of entities retrieved by GUID. This setting will not have any effect if **etl** profile is enabled.
