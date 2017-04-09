@@ -9,6 +9,7 @@ Configuration specific to Spring itself is described in Spring documentation.
 ## Configuration using profiles
 The following profiles can be turned on and off for different effects:
 
+* **custom** - let's one have an `application-custom.properties` file in the same directory as `application.properties`, that is ignored in Git.
 * **etl** - when profile is present, ETL routines will execute the first time application is started. When profile is not present, it is assumed that the database state is right, which might or might not be true.
 * **genderize** - whether or not connect to [Genderize.io](https://genderize.io/). When profile is present, connection would be made, and gender of real people will be decided upon responses from this API. If it is not gender accuracy that's currently important, it is advised that this profile be not present. Genderize.io offers 1000 free request a day, a number that could be exceeded when multiple tests are run, but a number well bellow what is needed for single datafeed, which required 150 to 200 API requests to Genderize.io.
 * **apiThrottle** - whether the API should be throttled. When enabled, throttling is performed according to settings from the [[throttle configuration|configuration#throttle-configuration]]. If not enabled, no throttle is performed.
