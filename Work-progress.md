@@ -22,7 +22,7 @@ Legend:
 - [x] Food **(U)**
 
 ### In progress
-- [ ] Locations **(U)** 
+- [ ] Places **(U)** 
 
 ### To do
 - [ ] Novel series **(R)**
