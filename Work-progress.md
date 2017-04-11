@@ -19,9 +19,10 @@ Legend:
 - [x] Comic collections **(R)**
 - [x] Species **(U)**
 - [x] Organizations **(U)**
+- [x] Food **(U)**
 
 ### In progress
-- [ ] Food **(U)**
+- [ ] Locations **(U)** 
 
 ### To do
 - [ ] Novel series **(R)**
@@ -45,4 +46,3 @@ Legend:
 - [ ] Video games **(R)**
 - [ ] Conflicts **(U)**
 - [ ] Stations **(U)**
-- [ ] Locations **(U)** 
