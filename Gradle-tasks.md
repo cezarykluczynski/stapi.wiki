@@ -1,8 +1,12 @@
 This page lists custom Gradle tasks.
 
-## endpointGen
-Task for generating scaffold endpoint code. After running the task, code will not compile and has to be corrected by hand, but some time could be saved this way. Two parameters are passed, target entity name and source entity name. Both entities should have the same name as the DB entities from model module, for example, **Movie** or **AstronomicalObject**.
+## codeGen
+Task for generating scaffold code. After running the task, code will not compile and has to be corrected by hand, but some time could be saved this way. Two following parameters can be passed: 
 
-Usage:
+* **-PsourceEntityName** - entity from which files will be copied.
+* **-PtargetEntityName** - entity to create.
+* **-PscaffoldType** (optional) - type of code to copy. Could be **endpoint** or **etl**. Default to **endpoint**.
 
-**gradle -PsourceEntityName=Comics -PtargetEntityName=ComicStrip endpointGen**
+Example usage:
+
+**gradle -PsourceEntityName=Comics -PtargetEntityName=ComicStrip -PscaffoldType=endpoint codeGen**
