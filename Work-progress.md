@@ -20,7 +20,7 @@ Legend:
 - [x] Species **(U)**
 - [x] Organizations **(U)**
 - [x] Food **(U)**
-- [z] Locations **(U)** 
+- [x] Locations **(U)** 
 
 ### In progress
 - [ ] Novels **(R)**
