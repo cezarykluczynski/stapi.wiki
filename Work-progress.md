@@ -20,15 +20,15 @@ Legend:
 - [x] Species **(U)**
 - [x] Organizations **(U)**
 - [x] Food **(U)**
+- [z] Locations **(U)** 
 
 ### In progress
-- [ ] Places **(U)** 
-
-### To do
-- [ ] Novel series **(R)**
 - [ ] Novels **(R)**
 - [ ] Reference books **(R)**
 - [ ] RPG books **(R)**
+
+### To do
+- [ ] Novel series **(R)**
 - [ ] Occupations **(U)**
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
