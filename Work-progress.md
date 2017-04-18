@@ -21,14 +21,13 @@ Legend:
 - [x] Organizations **(U)**
 - [x] Food **(U)**
 - [x] Locations **(U)** 
+- [x] Books **(R)**
 
 ### In progress
-- [ ] Novels **(R)**
-- [ ] Reference books **(R)**
-- [ ] RPG books **(R)**
+- [ ] Book series **(R)**
+- [ ] Book collections **(R)**
 
 ### To do
-- [ ] Novel series **(R)**
 - [ ] Occupations **(U)**
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
@@ -46,3 +45,4 @@ Legend:
 - [ ] Video games **(R)**
 - [ ] Conflicts **(U)**
 - [ ] Stations **(U)**
+- [ ] Literature **(U)**
