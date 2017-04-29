@@ -22,9 +22,9 @@ Legend:
 - [x] Food **(U)**
 - [x] Locations **(U)** 
 - [x] Books **(R)**
+- [x] Book series **(R)**
 
 ### In progress
-- [ ] Book series **(R)**
 - [ ] Book collections **(R)**
 
 ### To do
