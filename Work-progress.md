@@ -23,9 +23,10 @@ Legend:
 - [x] Locations **(U)** 
 - [x] Books **(R)**
 - [x] Book series **(R)**
+- [x] Book collections **(R)**
 
 ### In progress
-- [ ] Book collections **(R)**
+- [ ] Literature **(U)**
 
 ### To do
 - [ ] Occupations **(U)**
@@ -45,4 +46,3 @@ Legend:
 - [ ] Video games **(R)**
 - [ ] Conflicts **(U)**
 - [ ] Stations **(U)**
-- [ ] Literature **(U)**
