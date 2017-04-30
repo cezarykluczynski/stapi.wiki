@@ -29,7 +29,6 @@ Legend:
 - [ ] Literature **(U)**
 
 ### To do
-- [ ] Occupations **(U)**
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
 - [ ] Weapons **(U)**
