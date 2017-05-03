@@ -45,3 +45,10 @@ Legend:
 - [ ] Video games **(R)**
 - [ ] Conflicts **(U)**
 - [ ] Stations **(U)**
+- [ ] Medical conditions **(U)**
+- [ ] Drugs **(U)**
+- [ ] Holograms **(U)**
+- [ ] Fictional characters **(U)**
+- [ ] Crimes **(U)**
+- [ ] Clothing **(U)**
+- [ ] Seasons **(R)**
