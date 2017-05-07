@@ -29,7 +29,7 @@ Next, download XML dumps from [Memory Alpha](http://memory-alpha.wikia.com/wiki/
 
 Importing XML dumps is documented [here](https://www.mediawiki.org/wiki/Manual:Importing_XML_dumps).
 
-Edit `server/src/main/resources/application-source.properties` so that `source.mediaWiki.memoryAlphaEn.apiUrl` points
+Edit `server/src/main/resources/application-custom.properties` so that `source.mediaWiki.memoryAlphaEn.apiUrl` points
 to your copy of Memory Alpha, and `source.mediaWiki.memoryBetaEn.apiUrl` points to your copy of Memory Beta.
 
 ## Running for the first time
