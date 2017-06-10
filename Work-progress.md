@@ -26,17 +26,17 @@ Legend:
 - [x] Book collections **(R)**
 
 ### In progress
-- [ ] Literature **(U)**
+- [ ] Magazine series **(R)**
+- [ ] Magazines **(R)**
 
 ### To do
+- [ ] Literature **(U)**
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
 - [ ] Weapons **(U)**
 - [ ] Chemical compounds **(U)**
 - [ ] Animals **(U)**
 - [ ] Elements **(U)**
-- [ ] Magazine series **(R)**
-- [ ] Magazines **(R)**
 - [ ] Military conflicts **(U)**
 - [ ] Ranks **(U)**
 - [ ] Soundtracks **(R)**
