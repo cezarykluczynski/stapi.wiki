@@ -24,13 +24,13 @@ Legend:
 - [x] Books **(R)**
 - [x] Book series **(R)**
 - [x] Book collections **(R)**
+- [x] Magazine series **(R)**
+- [x] Magazines **(R)**
 
 ### In progress
-- [ ] Magazine series **(R)**
-- [ ] Magazines **(R)**
+- [ ] Literature **(U)**
 
 ### To do
-- [ ] Literature **(U)**
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
 - [ ] Weapons **(U)**
