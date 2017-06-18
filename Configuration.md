@@ -21,6 +21,9 @@ Profile **default** should always be on.
 * **stapi.datasource.main.url** - URL of database, check Spring documentation for details
 * **stapi.datasource.main.username** - database username
 * **stapi.datasource.main.password=stapi** - database password
+* **stapi.datasource.metrics.url** - URL of metrics database
+* **stapi.datasource.metrics.username** - metrics database username
+* **stapi.datasource.metrics.password=stapi** - metrics database password
 
 ### Sources
 * **source.mediaWiki.memoryAlphaEn.apiUrl** - URL of Memory Alpha API, or it's local fork.
