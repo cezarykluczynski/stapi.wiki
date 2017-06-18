@@ -12,6 +12,8 @@ You will need a copy of one of the tested database engines. When database engine
 
 Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy sections #Database, #ETL, and #Sources, from `server/src/main/resources/application.properties` into newly created `server/src/main/resources/application-custom.properties` file, in the same directory. By default, Oracle properties are commented out, and PostgreSQL properties are active.
 
+Two schemas are required. `stapi` and `stapi_metrics`.
+
 ## Data
 When database is set, data should be loaded to the empty database. This is done automatically when application is first started, and `etl` profile is on, and it is by default. Loading data could take a couple of hours, but is a one-time process.
 
