@@ -29,9 +29,13 @@ Legend:
 - [x] Literature **(U)**
 
 ### In progress
-- [ ] Trading cards **(R)**
+- [ ] Video **(R)**
 
 ### To do
+- [ ] Trading cards **(R)**
+- [ ] Seasons **(R)**
+- [ ] Soundtracks **(R)**
+- [ ] Video games **(R)**
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
 - [ ] Weapons **(U)**
@@ -40,9 +44,6 @@ Legend:
 - [ ] Elements **(U)**
 - [ ] Military conflicts **(U)**
 - [ ] Ranks **(U)**
-- [ ] Soundtracks **(R)**
-- [ ] Video **(R)**
-- [ ] Video games **(R)**
 - [ ] Conflicts **(U)**
 - [ ] Stations **(U)**
 - [ ] Medical conditions **(U)**
@@ -51,4 +52,3 @@ Legend:
 - [ ] Fictional characters **(U)**
 - [ ] Crimes **(U)**
 - [ ] Clothing **(U)**
-- [ ] Seasons **(R)**
