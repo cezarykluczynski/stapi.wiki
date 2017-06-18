@@ -29,7 +29,7 @@ Legend:
 - [x] Literature **(U)**
 
 ### In progress
-- [ ] Video **(R)**
+- [ ] Video releases **(R)**
 
 ### To do
 - [ ] Trading cards **(R)**
