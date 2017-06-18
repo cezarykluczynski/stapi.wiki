@@ -26,9 +26,10 @@ Legend:
 - [x] Book collections **(R)**
 - [x] Magazine series **(R)**
 - [x] Magazines **(R)**
+- [x] Literature **(U)**
 
 ### In progress
-- [ ] Literature **(U)**
+- [ ] Trading cards **(R)**
 
 ### To do
 - [ ] Starship classes **(U)**
@@ -40,7 +41,6 @@ Legend:
 - [ ] Military conflicts **(U)**
 - [ ] Ranks **(U)**
 - [ ] Soundtracks **(R)**
-- [ ] Trading cards **(R)**
 - [ ] Video **(R)**
 - [ ] Video games **(R)**
 - [ ] Conflicts **(U)**
