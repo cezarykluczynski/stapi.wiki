@@ -30,10 +30,10 @@ Legend:
 
 ### In progress
 - [ ] Video releases **(R)**
+- [ ] Seasons **(R)**
 
 ### To do
 - [ ] Trading cards **(R)**
-- [ ] Seasons **(R)**
 - [ ] Soundtracks **(R)**
 - [ ] Video games **(R)**
 - [ ] Starship classes **(U)**
