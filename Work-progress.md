@@ -27,10 +27,10 @@ Legend:
 - [x] Magazine series **(R)**
 - [x] Magazines **(R)**
 - [x] Literature **(U)**
+- [x] Seasons **(R)**
 
 ### In progress
 - [ ] Video releases **(R)**
-- [ ] Seasons **(R)**
 
 ### To do
 - [ ] Trading cards **(R)**
