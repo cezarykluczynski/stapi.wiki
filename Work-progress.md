@@ -28,12 +28,12 @@ Legend:
 - [x] Magazines **(R)**
 - [x] Literature **(U)**
 - [x] Seasons **(R)**
+- [x] Video releases **(R)**
 
 ### In progress
-- [ ] Video releases **(R)**
+- [ ] Trading cards **(R)**
 
 ### To do
-- [ ] Trading cards **(R)**
 - [ ] Soundtracks **(R)**
 - [ ] Video games **(R)**
 - [ ] Starship classes **(U)**
