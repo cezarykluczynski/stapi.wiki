@@ -29,13 +29,13 @@ Legend:
 - [x] Literature **(U)**
 - [x] Seasons **(R)**
 - [x] Video releases **(R)**
+- [x] Trading cards **(R)**
 
 ### In progress
-- [ ] Trading cards **(R)**
+- [ ] Video games **(R)**
 
 ### To do
 - [ ] Soundtracks **(R)**
-- [ ] Video games **(R)**
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
 - [ ] Weapons **(U)**
