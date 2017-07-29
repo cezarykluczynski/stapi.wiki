@@ -29,6 +29,8 @@ Legend:
 - [x] Literature **(U)**
 - [x] Seasons **(R)**
 - [x] Video releases **(R)**
+- [x] Trading card sets **(R)**
+- [x] Trading card decks **(R)**
 - [x] Trading cards **(R)**
 
 ### In progress
