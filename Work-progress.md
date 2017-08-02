@@ -35,9 +35,9 @@ Legend:
 
 ### In progress
 - [ ] Video games **(R)**
+- [ ] Soundtracks **(R)**
 
 ### To do
-- [ ] Soundtracks **(R)**
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
 - [ ] Weapons **(U)**
