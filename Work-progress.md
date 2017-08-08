@@ -44,7 +44,6 @@ Legend:
 - [ ] Chemical compounds **(U)**
 - [ ] Animals **(U)**
 - [ ] Elements **(U)**
-- [ ] Military conflicts **(U)**
 - [ ] Ranks **(U)**
 - [ ] Conflicts **(U)**
 - [ ] Stations **(U)**
