@@ -32,9 +32,9 @@ Legend:
 - [x] Trading card sets **(R)**
 - [x] Trading card decks **(R)**
 - [x] Trading cards **(R)**
+- [x] Video games **(R)**
 
 ### In progress
-- [ ] Video games **(R)**
 - [ ] Soundtracks **(R)**
 
 ### To do
