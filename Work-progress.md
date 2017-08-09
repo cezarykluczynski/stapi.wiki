@@ -33,13 +33,13 @@ Legend:
 - [x] Trading card decks **(R)**
 - [x] Trading cards **(R)**
 - [x] Video games **(R)**
+- [x] Soundtracks **(R)**
 
 ### In progress
-- [ ] Soundtracks **(R)**
-
-### To do
 - [ ] Starship classes **(U)**
 - [ ] Starships **(U)**
+
+### To do
 - [ ] Weapons **(U)**
 - [ ] Chemical compounds **(U)**
 - [ ] Animals **(U)**
