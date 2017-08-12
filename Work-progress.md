@@ -36,11 +36,11 @@ Legend:
 - [x] Soundtracks **(R)**
 
 ### In progress
-- [ ] Starship classes **(U)**
-- [ ] Starships **(U)**
+- [ ] Weapons **(U)**
 
 ### To do
-- [ ] Weapons **(U)**
+- [ ] Spacecraft classes **(U)**
+- [ ] Spacecrafts **(U)**
 - [ ] Chemical compounds **(U)**
 - [ ] Animals **(U)**
 - [ ] Elements **(U)**
