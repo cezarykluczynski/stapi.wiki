@@ -34,13 +34,13 @@ Legend:
 - [x] Trading cards **(R)**
 - [x] Video games **(R)**
 - [x] Soundtracks **(R)**
+- [x] Weapons **(U)**
 
 ### In progress
-- [ ] Weapons **(U)**
-
-### To do
 - [ ] Spacecraft classes **(U)**
 - [ ] Spacecrafts **(U)**
+
+### To do
 - [ ] Chemical compounds **(U)**
 - [ ] Animals **(U)**
 - [ ] Elements **(U)**
