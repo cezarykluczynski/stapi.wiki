@@ -35,7 +35,7 @@ Legend:
 - [x] Video games **(R)**
 - [x] Soundtracks **(R)**
 - [x] Weapons **(U)**
-- [ ] Spacecraft classes **(U)**
+- [x] Spacecraft classes **(U)**
 
 ### In progress
 - [ ] Spacecrafts **(U)**
