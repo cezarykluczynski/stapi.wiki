@@ -36,9 +36,11 @@ Legend:
 - [x] Soundtracks **(R)**
 - [x] Weapons **(U)**
 - [x] Spacecraft classes **(U)**
+- [x] Spacecrafts **(U)**
 
 ### In progress
-- [ ] Spacecrafts **(U)**
+- [ ] Holograms **(U)**
+- [ ] Fictional characters **(U)**
 
 ### To do
 - [ ] Chemical compounds **(U)**
@@ -49,7 +51,5 @@ Legend:
 - [ ] Stations **(U)**
 - [ ] Medical conditions **(U)**
 - [ ] Drugs **(U)**
-- [ ] Holograms **(U)**
-- [ ] Fictional characters **(U)**
 - [ ] Crimes **(U)**
 - [ ] Clothing **(U)**
