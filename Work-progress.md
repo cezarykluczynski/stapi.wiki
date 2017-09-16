@@ -39,14 +39,12 @@ Legend:
 - [x] Spacecrafts **(U)**
 
 ### In progress
-- [ ] Holograms **(U)**
-- [ ] Fictional characters **(U)**
+- [ ] Ranks **(U)**
 
 ### To do
 - [ ] Chemical compounds **(U)**
 - [ ] Animals **(U)**
 - [ ] Elements **(U)**
-- [ ] Ranks **(U)**
 - [ ] Conflicts **(U)**
 - [ ] Stations **(U)**
 - [ ] Medical conditions **(U)**
