@@ -39,7 +39,7 @@ Legend:
 - [x] Spacecrafts **(U)**
 
 ### In progress
-- [ ] Ranks **(U)**
+- [ ] Titles **(U)**
 
 ### To do
 - [ ] Chemical compounds **(U)**
