@@ -37,17 +37,16 @@ Legend:
 - [x] Weapons **(U)**
 - [x] Spacecraft classes **(U)**
 - [x] Spacecrafts **(U)**
+- [x] Titles **(U)**
 
 ### In progress
-- [ ] Titles **(U)**
+- [ ] Materials **(U)**
 
 ### To do
-- [ ] Chemical compounds **(U)**
 - [ ] Animals **(U)**
 - [ ] Elements **(U)**
 - [ ] Conflicts **(U)**
 - [ ] Stations **(U)**
 - [ ] Medical conditions **(U)**
-- [ ] Drugs **(U)**
 - [ ] Crimes **(U)**
 - [ ] Clothing **(U)**
