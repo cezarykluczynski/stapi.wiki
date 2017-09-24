@@ -17,7 +17,16 @@ Two schemas are required. `stapi` and `stapi_metrics`.
 ## Data
 When database is set, data should be loaded to the empty database. This is done automatically when application is first started, and `etl` profile is on, and it is by default. Loading data could take a couple of hours, but is a one-time process.
 
-To start application, use the following command:
+In the future, database dumps will be available.
+
+## Compile and run
+
+To compile everything, run:
+```sh
+./gradlew assemble
+```
+
+To start application, run:
 ```sh
 ./gradlew bootRun
 ```
