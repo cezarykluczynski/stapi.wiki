@@ -38,15 +38,15 @@ Legend:
 - [x] Spacecraft classes **(U)**
 - [x] Spacecrafts **(U)**
 - [x] Titles **(U)**
+- [x] Materials **(U)**
 
 ### In progress
-- [ ] Materials **(U)**
+- [ ] Stations **(U)**
 
 ### To do
 - [ ] Animals **(U)**
 - [ ] Elements **(U)**
 - [ ] Conflicts **(U)**
-- [ ] Stations **(U)**
 - [ ] Medical conditions **(U)**
 - [ ] Crimes **(U)**
 - [ ] Clothing **(U)**
