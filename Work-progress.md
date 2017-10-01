@@ -41,12 +41,11 @@ Legend:
 - [x] Materials **(U)**
 
 ### In progress
-- [ ] Stations **(U)**
+- [ ] Conflicts **(U)**
 
 ### To do
 - [ ] Animals **(U)**
 - [ ] Elements **(U)**
-- [ ] Conflicts **(U)**
 - [ ] Medical conditions **(U)**
 - [ ] Crimes **(U)**
 - [ ] Clothing **(U)**
