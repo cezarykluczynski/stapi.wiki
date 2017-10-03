@@ -12,6 +12,7 @@ STAPI, a Star Trek API, is an attempt to create public Star Trek API, similar to
 
 ### Run own instance of STAPI
 * [[Basic setup]]
+* [[Deployment]] - how to deploy to Tomcat
 
 ### Contribute to STAPI
 * [[Contributing]] guidelines
