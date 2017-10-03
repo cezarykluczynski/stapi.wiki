@@ -10,7 +10,7 @@ You will need a copy of one of the tested database engines. When database engine
 
 **Important note:** when creating database, charset must be set to UTF-8.
 
-Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy sections #Database, #ETL, and #Sources, from `server/src/main/resources/application.properties` into newly created `server/src/main/resources/application-custom.properties` file, in the same directory. By default, Oracle properties are commented out, and PostgreSQL properties are active.
+Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy sections #Database, #ETL, and #Sources, from `server/src/main/resources/application.properties` into newly created `server/src/main/resources/application-stapi-custom.properties` file, in the same directory. By default, Oracle properties are commented out, and PostgreSQL properties are active.
 
 Two schemas are required. `stapi` and `stapi_metrics`.
 
