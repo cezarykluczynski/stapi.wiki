@@ -39,12 +39,12 @@ Legend:
 - [x] Spacecrafts **(U)**
 - [x] Titles **(U)**
 - [x] Materials **(U)**
+- [x] Conflicts **(U)**
 
 ### In progress
-- [ ] Conflicts **(U)**
+- [ ] Animals **(U)**
 
 ### To do
-- [ ] Animals **(U)**
 - [ ] Elements **(U)**
 - [ ] Medical conditions **(U)**
 - [ ] Crimes **(U)**
