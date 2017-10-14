@@ -40,12 +40,12 @@ Legend:
 - [x] Titles **(U)**
 - [x] Materials **(U)**
 - [x] Conflicts **(U)**
+- [x] Animals **(U)**
 
 ### In progress
-- [ ] Animals **(U)**
+- [ ] Elements **(U)**
 
 ### To do
-- [ ] Elements **(U)**
 - [ ] Medical conditions **(U)**
 - [ ] Crimes **(U)**
 - [ ] Clothing **(U)**
