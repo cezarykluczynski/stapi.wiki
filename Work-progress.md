@@ -47,5 +47,4 @@ Legend:
 - [ ] Medical conditions **(U)**
 
 ### To do
-- [ ] Crimes **(U)**
-- [ ] Clothing **(U)**
+- [ ] Occupations **(U)**
