@@ -41,11 +41,11 @@ Legend:
 - [x] Materials **(U)**
 - [x] Conflicts **(U)**
 - [x] Animals **(U)**
+- [x] Elements **(U)**
 
 ### In progress
-- [ ] Elements **(U)**
+- [ ] Medical conditions **(U)**
 
 ### To do
-- [ ] Medical conditions **(U)**
 - [ ] Crimes **(U)**
 - [ ] Clothing **(U)**
