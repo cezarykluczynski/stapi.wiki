@@ -48,3 +48,4 @@ Legend:
 
 ### To do
 - [ ] Occupations **(U)**
+- [ ] Technology **(U)**
