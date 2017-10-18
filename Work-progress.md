@@ -42,10 +42,10 @@ Legend:
 - [x] Conflicts **(U)**
 - [x] Animals **(U)**
 - [x] Elements **(U)**
+- [x] Medical conditions **(U)**
 
 ### In progress
-- [ ] Medical conditions **(U)**
+- [ ] Technology **(U)**
 
 ### To do
 - [ ] Occupations **(U)**
-- [ ] Technology **(U)**
