@@ -43,9 +43,7 @@ Legend:
 - [x] Animals **(U)**
 - [x] Elements **(U)**
 - [x] Medical conditions **(U)**
+- [x] Technology **(U)**
 
 ### In progress
-- [ ] Technology **(U)**
-
-### To do
 - [ ] Occupations **(U)**
