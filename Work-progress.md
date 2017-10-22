@@ -1,3 +1,5 @@
+> This page is kept here for historical reasons. It was originally created to track the progress of intense STAPI development between October 2016 and October 2017.
+
 The overall progress of STAPI can be determined by the number of entities that are already developed. This page lists them.
 
 Legend:
@@ -44,6 +46,4 @@ Legend:
 - [x] Elements **(U)**
 - [x] Medical conditions **(U)**
 - [x] Technology **(U)**
-
-### In progress
-- [ ] Occupations **(U)**
+- [x] Occupations **(U)**
