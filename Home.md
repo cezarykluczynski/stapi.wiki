@@ -23,5 +23,5 @@ STAPI, a Star Trek API, is an attempt to create public Star Trek API, similar to
 ### Other topics
 * [[Work progress]] - what is done, and what's yet to be done
 * [[Architecture overview]]
-* [[Code conventions]]
+* [[Coding conventions]]
 * [[Scheduled tasks]]
