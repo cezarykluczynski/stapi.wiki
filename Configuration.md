@@ -67,3 +67,11 @@ Every can be configured in a similar manner. All steps share the same properties
 
 ### Cache configuration
 * **cache.cachingStrategyType** - default strategy for caching read-only database queries. Possible values are **NO_CACHE**, **CACHE_ALL**, and **CACHE_FULL_ENTITIES**. The first two are self-explanatory. **CACHE_FULL_ENTITIES** will cache only results of entities retrieved by GUID. This setting will not have any effect if **etl** profile is enabled.
+
+### OAuth configuration
+For GitHub OAuth to work, a set of clientId and clientSecret should be configured.
+
+* **oauth.github.clientId=CLIENT_ID** - client ID taken from GitHub OAuth application page.
+* **oauth.github.clientSecret=CLIENT_SECRET** - client secret taken from GitHub OAuth application page. Should never be made publically available.
+* **oauth.github.adminIdentifiers=1,2,3** - GitHub user IDs of users who should also site admins.
+ 
