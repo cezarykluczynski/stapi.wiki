@@ -2,7 +2,7 @@ STAPI is written in Java (production code) and Groovy (tests), with some fronten
 
 * Java version is 1.8, but there is a plan to [[migrate to Java 9|Java 9 migration]], as soon as it is possible. 
 * Groovy version is Groovy 2.4.x.
-* TypeScript version is 2.3.x.
+* TypeScript version is 2.5.x.
 
 ## Architecture overwiev
 STAPI is a monolithic application, meaning that there is only one WAR file to be built from sourced. 
