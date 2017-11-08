@@ -74,4 +74,9 @@ For GitHub OAuth to work, a set of clientId and clientSecret should be configure
 * **oauth.github.clientId=CLIENT_ID** - client ID taken from GitHub OAuth application page.
 * **oauth.github.clientSecret=CLIENT_SECRET** - client secret taken from GitHub OAuth application page. Should never be made publically available.
 * **oauth.github.adminIdentifiers=1,2,3** - GitHub user IDs of users who should also site admins.
- 
+
+### API keys
+API keys limits can be configured using properties.
+
+* **apiKey.keyLimitPerAccount** - how much keys can a single account have. Default to 5.
+* **apiKey.requestLimitPerKey** - requests limit per key. Default to 10000.
