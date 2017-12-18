@@ -80,3 +80,19 @@ API keys limits can be configured using properties.
 
 * **apiKey.keyLimitPerAccount** - how much keys can a single account have. Default to 5.
 * **apiKey.requestLimitPerKey** - requests limit per key. Default to 10000.
+
+### Actuator
+Actuator is disabled by default, but it can be enabled using following configuration:
+
+`endpoints.metrics.enabled=true`
+
+`endpoints.health.enabled=true`
+
+`endpoints.info.enabled=true`
+
+`security.user.name=USERNAME`
+
+`security.user.password=PASSWORD`
+
+USERNAME and PASSWORD should be changed to something unguessable.
+
