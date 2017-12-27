@@ -2,7 +2,7 @@
 STAPI, a Star Trek API, is an attempt to create public Star Trek API, similar to what
 [Star Wars API](https://github.com/phalt/swapi) and [PokeAPI](https://github.com/PokeAPI/pokeapi) accomplished.
 
-**Note:** this is still a [[work in progress|work progress]], not suitable for production use.
+**Note:** this is still an alpha version, and should be used on production with caution.
 
 ## Topics
 ### Consume STAPI
@@ -13,6 +13,7 @@ STAPI, a Star Trek API, is an attempt to create public Star Trek API, similar to
 ### Run own instance of STAPI
 * [[Basic setup]]
 * [[Deployment]] - how to deploy to Tomcat
+* [[Database dumps]] - latest data downloads
 
 ### Contribute to STAPI
 * [[Contributing]] guidelines
