@@ -1,4 +1,4 @@
-STAPI is written in Java (production code) and Groovy (tests), with some frontend (around 1% of total codebase) written in TypeScript, HTML, and LESS.
+STAPI is written in Java (production code) and Groovy (tests), with some frontend (around 2% of total codebase) written in TypeScript, HTML, and LESS.
 
 * Java version is 1.8, but there is a plan to [[migrate to Java 9|Java 9 migration]], as soon as it is possible. 
 * Groovy version is Groovy 2.4.x.
