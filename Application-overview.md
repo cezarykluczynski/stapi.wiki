@@ -5,7 +5,9 @@ STAPI is written in Java (production code) and Groovy (tests), with some fronten
 * TypeScript version is 2.5.x.
 
 ## Architecture overwiev
-STAPI is a monolithic application, meaning that there is only one WAR file to be built from sourced. 
+STAPI is a monolithic application, meaning that there is only one WAR file to be built from sourced.
+
+Also, a Java client can be build from sources.
 
 This application can be run in two ways, with or without ETL process. Without ETL enabled, is simply acts as a server for REST and SOAP endpoints, and the underlying database. With ETL enabled, it updates database schema to the latest version and run the enabled ETL steps. ETL can be turned on and off with [[configuration properties|configuration#etl-configuration]].
 
