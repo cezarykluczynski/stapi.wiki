@@ -96,3 +96,8 @@ Actuator is disabled by default, but it can be enabled using following configura
 
 USERNAME and PASSWORD should be changed to something unguessable.
 
+### Legal documents
+Terms of service and privacy policy can be configured with properties. Both files are optional, HTML-formatter text files (without `<html>`, `<head>`, and `<body>` tags, just the formatting), that will be used on /terms-of-service and /privacy-policy pages, respectivelly.
+
+* **legal.termsOfService** - full path to terms of service.
+* **legal.privacyPolicy** - full path to privacy policy.
