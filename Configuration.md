@@ -60,6 +60,9 @@ Every can be configured in a similar manner. All steps share the same properties
 * **step.XXX.order=1** - order in which steps are executed. Currently not used, but validated  - no duplicated order values are allowed.
 
 ### Throttle configuration
+* **throttle.validateFrequentRequests** - whether too fast request should be rejected. Default to true.
+* **throttle.throttleIpAddresses** - whether IP adresses should be considered when throttling. Default to false, meaning there is no API limit on IP address.
+* **throttle.throttleApiKey** - whether API keys should be considered when throttling. Default to false, which means API keys are ignored.
 * **throttle.ipAddressHourlyLimit** - how much request can an IP do every hour. Default to 250.
 * **throttle.minutesToDeleteExpiredIpAddresses** - how much minutes should pass before expired entries for IP's are deleted. Default to 1815.
 * **throttle.frequentRequestsPeriodLengthInSeconds** - how much seconds should requests be considered when deciding whether requests are flowing too fast. Default to 15.
