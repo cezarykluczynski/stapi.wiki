@@ -6,7 +6,7 @@ STAPI, a Star Trek API, is an attempt to create public Star Trek API, similar to
 
 ## Topics
 ### Consume STAPI
-* [[Quick start]] - all the information necessary to use STAPI, with example requests
+* [API overview](http://stapi.co/api-overview) - all the information necessary to use STAPI, with example requests
 * [[Contracts]] - human and machine-readable description of API's endpoints
 * [[Clients]] - how to connect to STAPI
 
