@@ -18,9 +18,10 @@ Where **STAPI2** is the target user. Note that the phrase **STAPI2** it is prese
 To import database dump, open SQL Developer as user STAPI (or whathever the user name should be), then enter command `@/path/to/dump.sql` (on Linux) or `@C:\path\to\dump.sql` (on Windows) and hit Ctrl + Enter. Import takes several minutes.
 
 ### Download links
-Dumps are hosted on Google Drive. You can ignore unsuccessful preview attemp, and just hit download icon in the top right corner.
+Dumps are hosted on S3 and can be downloader directly.
 
-* [2017-12-27](https://drive.google.com/file/d/1iVdS4vvSHqVQeqTU9hVSAuxwnhR8DGDA/view?usp=sharing) – dump from December 27, 2017. Compatible with version 0.0.12+.
+* [2018-06-09](https://s3.us-east-2.amazonaws.com/static.stapi/db_dumps/2018-06-09/stapi_oracle_dump_2018-06-09.zip) – dump from June 09, 2018. Compatible with version 0.0.13+.
+* [2017-12-27](https://s3.us-east-2.amazonaws.com/static.stapi/db_dumps/2017-12-27/stapi_oracle_dump_2017-12-27.zip) – dump from December 27, 2017. Compatible with version 0.0.12+.
 
 ## Other SQL formats
 If you are in a strong need of dumps for other database engines to be made available, please open [an issue](https://github.com/cezarykluczynski/stapi/issues).
