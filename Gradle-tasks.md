@@ -25,3 +25,52 @@ After that, a docker push is required (with right privileges of course):
 docker push cezarykluczynski/stapi:2022-12
 docker push cezarykluczynski/stapi:latest
 ```
+
+## client:uploadArchives
+
+This is more of a note to myself (@cezarykluczynski) on how to publish Java clients.
+
+GPG keys expire every two years, so a new key could be needed:
+
+```
+gpg --gen-key
+```
+
+Get KEY_ID:
+```
+gpg --list-keys
+```
+
+Publish key:
+```
+# gpg --keyserver keyserver.ubuntu.com --send-keys KEY_ID_HERE
+```
+
+Generate secring.gpg:
+```
+gpg --keyring secring.gpg --export-secret-keys > ~/.gnupg/secring.gpg
+```
+
+Have ~/.gradle/gradle.properties with the following content:
+```
+ossrhUsername=cezary.kluczynski
+ossrhPassword=PASSWORD
+signing.keyId=LAST_8_CHARS_OF_KEY_ID
+signing.password=GPG_KEY_PASSPHRASE
+signing.secretKeyRingFile=FULL_PATH_TO_SECRING
+```
+
+Run gradle task:
+```
+gradle client:uploadArchives
+```
+
+Go to https://oss.sonatype.org/ using ossrhUsername and ossrhPassword, to the Staging Repositories section, and refresh.
+
+Make sure new client version is there in content tab.
+
+Click "Close" on top. Wait for evaluation to finish.
+
+In case of troubles, follow [this guide](https://central.sonatype.org/publish/release/#locate-and-examine-your-staging-repository).
+
+
