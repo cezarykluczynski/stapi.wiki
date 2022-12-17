@@ -69,7 +69,7 @@ Go to https://oss.sonatype.org/ using ossrhUsername and ossrhPassword, to the St
 
 Make sure new client version is there in content tab.
 
-Click "Close" on top. Wait for evaluation to finish.
+Click "Close" on top. Wait for evaluation to finish. Click "Release" on top.
 
 In case of troubles, follow [this guide](https://central.sonatype.org/publish/release/#locate-and-examine-your-staging-repository).
 
