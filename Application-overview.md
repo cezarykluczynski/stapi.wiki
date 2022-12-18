@@ -1,13 +1,13 @@
 STAPI is written in Java (production code) and Groovy (tests), with some frontend (around 2% of total codebase) written in TypeScript, HTML, and LESS.
 
-* Java version is 1.8, but there is a plan to [[migrate to Java 9|Java 9 migration]], as soon as it is possible. 
+* Java version is 1.8, but there is a plan to [[migrate to Java 11, then to Java 17|Java migration]], as soon as it is possible. 
 * Groovy version is Groovy 2.4.x.
 * TypeScript version is 2.5.x.
 
 ## Architecture overwiev
-STAPI is a monolithic application, meaning that there is only one WAR file to be built from sourced.
+STAPI is a monolithic application, meaning that there is only one WAR file to be built from sources. Application can be run with several profiles that changes it's behaviour.
 
-Also, a Java client can be build from sources.
+Also, a [[Java client]] can be build from sources.
 
 This application can be run in two ways, with or without ETL process. Without ETL enabled, is simply acts as a server for REST and SOAP endpoints, and the underlying database. With ETL enabled, it updates database schema to the latest version and run the enabled ETL steps. ETL can be turned on and off with [[configuration properties|configuration#etl-configuration]].
 
