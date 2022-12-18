@@ -1,19 +1,14 @@
-## About
-STAPI, a Star Trek API, is an attempt to create public Star Trek API, similar to what
-[Star Wars API](https://github.com/phalt/swapi) and [PokeAPI](https://github.com/PokeAPI/pokeapi) accomplished.
-
-**Note:** this is still an alpha version, and should be used on production with caution.
-
 ## Topics
 ### Consume STAPI
-* [API overview](http://stapi.co/api-overview) - all the information necessary to use STAPI, with example requests
-* [[Contracts]] - human and machine-readable description of API's endpoints
-* [[Clients]] - how to connect to STAPI
+* [API overview](http://stapi.co/api-overview) - information necessary to start using STAPI
+* [Clients](http://stapi.co/clients) - available clients
+* [[Java client]] - example how to use STAPI Java client
 
 ### Run own instance of STAPI
 * [[Basic setup]]
 * [[Deployment]] - how to deploy to Tomcat
 * [[Database dumps]] - latest data downloads
+* [Docker](https://hub.docker.com/r/cezarykluczynski/stapi) - how to run as a Docker container
 
 ### Contribute to STAPI
 * [[Contributing]] guidelines
@@ -22,8 +17,6 @@ STAPI, a Star Trek API, is an attempt to create public Star Trek API, similar to
 * [[Gradle tasks]] - custom Gradle task list
 
 ### Other topics
-* [[Work progress]] - what is done, and what's yet to be done
 * [[Application overview]]
-* [[Coding conventions]]
-* [[Java 9 migration]]
-* [[Scheduled tasks]]
+* [[Versioning]]
+* [[Java migration]]
