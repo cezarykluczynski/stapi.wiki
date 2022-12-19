@@ -4,7 +4,7 @@ STAPI could be run by anyone, using resources found free on the internet. Some t
 [Java 8 Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) has to be installed, and JAVA_HOME has to be set.
 
 ## Database
-STAPI was tested with Oracle Express Edition 11g, and with PostgreSQL 9.4.
+In the past, STAPI was developed using Oracle DB, but since moved to Postgres 10. DB versioning is maintained using XML-based Liquibase migrations, so running with a different database shouldn't be much of an issue, but please [open an issue](https://github.com/cezarykluczynski/stapi/issues) in case of incompabilities.
 
 You will need a copy of one of the tested database engines. When database engine is installed, create new database using a tool of choice, for example, SQL Developer for Oracle, or PG Admin for PostgreSQL.
 
@@ -12,12 +12,12 @@ You will need a copy of one of the tested database engines. When database engine
 
 Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy sections #Database, #ETL, and #Sources, from `server/src/main/resources/application.properties` into newly created `server/src/main/resources/application-stapi-custom.properties` file, in the same directory. By default, Oracle properties are commented out, and PostgreSQL properties are active.
 
-Two schemas are required. `stapi` and `stapi_metrics`.
+New schema is required, called simply `stapi`.
 
 ## Data
-When database is set, data should be loaded to the empty database. This is done automatically when application is first started, and `etl` profile is on, and it is by default. Loading data could take a couple of hours, but is a one-time process.
+When database is set, data should be loaded to the empty database. This is done automatically when application is first started, and `etl` profile is on, and it is by default. Loading data could take a couple of days, but is a one-time process.
 
-In the future, database dumps will be available.
+[[Database dumps]] are available.
 
 ## Compile and run
 
@@ -30,6 +30,8 @@ To start application, run:
 ```sh
 ./gradlew bootRun
 ```
+
+But you are probably using a IDE that can run Spring Boot application easily.
 
 ## More
 To learn more about the other options, see [[development]].
