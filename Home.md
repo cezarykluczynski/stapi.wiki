@@ -6,7 +6,7 @@
 
 ### Run own instance of STAPI
 * [[Basic setup]]
-* [[Deployment]] - how to deploy to Tomcat
+* [[Deployment to Tomcat]] - how to deploy to Tomcat
 * [[Database dumps]] - latest data downloads
 * [Docker](https://hub.docker.com/r/cezarykluczynski/stapi) - how to run as a Docker container
 
