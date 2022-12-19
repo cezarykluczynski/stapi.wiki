@@ -11,9 +11,9 @@ The following profiles can be turned on and off for different effects:
 
 * **stapi-custom** - lets us have an `application-stapi-custom.properties` file in the same directory as `application.properties`. This file is ignored by Git.
 * **genderize** - whether or not connect to [Genderize.io](https://genderize.io/). When profile is present, connection would be made, and gender of real people will be decided upon responses from this API. If it is not gender accuracy that's currently important, it is advised that this profile be not present. Genderize.io offers 1000 free request a day, a number that could be exceeded when multiple tests are run, but a number well bellow what is needed for single datafeed, which required 150 to 200 API requests to Genderize.io.
-* **apiThrottle** - whether the API should be throttled. When enabled, throttling is performed according to settings from the [[throttle configuration|configuration#throttle-configuration]]. If not enabled, no throttle is performed.
+* **docker** - profile used for when [STAPI's Docker image](https://hub.docker.com/r/cezarykluczynski/stapi) is built. Changes compared to non-Docker version are minimal and only related to where some static files are stored in the Docker container.
 
-Profiles **default** and **stapi-custom** should always be on.
+**Note:** Profiles **default** and **stapi-custom** should always be on.
 
 ## Configuration properties
 ### Database properties
@@ -29,11 +29,6 @@ Profiles **default** and **stapi-custom** should always be on.
 * **logging.config** - location of logback config. Default to classpath:logback-spring.xml
 
 The remaining properties prefixed with `logging.` are responsible for logging levels for a various packages. The exact configuration can be found [https://github.com/cezarykluczynski/stapi/blob/master/server/src/main/resources/logback-spring.xml](here).
-
-### Hits statistics
-Those properties control how ofter endpoint hit statistics are persisted and read to be displayed on the statistics subpage. Reads and writes are executed by two indepentent asynchronous processes, so cron expressions should not overlap.
-* **statistics.persist.endpointHit** - when endpoint hits statistics should be persisted. Default to 0 * * * * *
-* **statistics.read.endpointHit** - when endpoint hits statistics should be read to be displayed on the statistics subpage. Default to 30 * * * * *
 
 ### Sources
 * **source.mediaWiki.memoryAlphaEn.apiUrl** - URL of Memory Alpha API, or it's local fork.
@@ -59,30 +54,8 @@ Every can be configured in a similar manner. All steps share the same properties
 * **step.XXX.commitInterval=50** - how ofter should the resulting entities be saved. Commit interval 1, when found, should not be changed, because steps that have it were not tested with higher intervals. Steps with commit interval higher than 1 could be tuned. 
 * **step.XXX.order=1** - order in which steps are executed. Currently not used, but validated  - no duplicated order values are allowed.
 
-### Throttle configuration
-* **throttle.validateFrequentRequests** - whether too fast request should be rejected. Default to true.
-* **throttle.throttleIpAddresses** - whether IP adresses should be considered when throttling. Default to false, meaning there is no API limit on IP address.
-* **throttle.throttleApiKey** - whether API keys should be considered when throttling. Default to false, which means API keys are ignored.
-* **throttle.ipAddressHourlyLimit** - how much request can an IP do every hour. Default to 250.
-* **throttle.minutesToDeleteExpiredIpAddresses** - how much minutes should pass before expired entries for IP's are deleted. Default to 1815.
-* **throttle.frequentRequestsPeriodLengthInSeconds** - how much seconds should requests be considered when deciding whether requests are flowing too fast. Default to 15.
-* **throttle.frequentRequestsMaxRequestsPerPeriod** - how much requests can be done in a period defined by **throttle.frequentRequestsPeriodLengthInSeconds**. Default to 45.
-
 ### Cache configuration
 * **cache.cachingStrategyType** - default strategy for caching read-only database queries. Possible values are **NO_CACHE**, **CACHE_ALL**, and **CACHE_FULL_ENTITIES**. The first two are self-explanatory. **CACHE_FULL_ENTITIES** will cache only results of entities retrieved by GUID. This setting will not have any effect if **etl** profile is enabled.
-
-### OAuth configuration
-For GitHub OAuth to work, a set of clientId and clientSecret should be configured.
-
-* **oauth.github.clientId=CLIENT_ID** - client ID taken from GitHub OAuth application page.
-* **oauth.github.clientSecret=CLIENT_SECRET** - client secret taken from GitHub OAuth application page. Should never be made publically available.
-* **oauth.github.adminIdentifiers=1,2,3** - GitHub user IDs of users who should also site admins.
-
-### API keys
-API keys limits can be configured using properties.
-
-* **apiKey.keyLimitPerAccount** - how much keys can a single account have. Default to 5.
-* **apiKey.requestLimitPerKey** - requests limit per key. Default to 10000.
 
 ### Actuator
 Actuator is disabled by default, but it can be enabled using following configuration:
