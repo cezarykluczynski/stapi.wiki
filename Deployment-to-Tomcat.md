@@ -1,4 +1,4 @@
-**Note**: Although this instruction probably is still valid, it's of little use since the introduction of [Docker images](https://hub.docker.com/r/cezarykluczynski/stapi), and will not be updated.
+**Note**: Although this instruction is probably still valid, it's of little use since the introduction of [Docker images](https://hub.docker.com/r/cezarykluczynski/stapi), and will not be updated.
 
 ## Tomcat 8
 
