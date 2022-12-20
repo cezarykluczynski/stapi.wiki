@@ -1,6 +1,6 @@
 ## Consume STAPI
-* [API overview](http://stapi.co/api-overview) – information necessary to start using STAPI
-* [Clients](http://stapi.co/clients) – available clients
+* [API overview](https://stapi.co/api-overview) – information necessary to start using STAPI
+* [Clients](https://stapi.co/clients) – available clients
 * [[Java client]] – examples on how to use STAPI Java client
 
 ## Run own instance of STAPI
