@@ -2,7 +2,7 @@ Clients, endpoints, database schema, and STAPI data are versioned independently.
 
 ## Clients ##
 
-[Clients](http://stapi.co/clients) for every language are versioned independently from each other, and independently from andpoints, database schema, and STAPI data. Only Java client is maintained as part of this repository. It's best to always use newest version of clients and refer to clients individual documentation.
+[Clients](https://stapi.co/clients) for every language are versioned independently from each other, and independently from andpoints, database schema, and STAPI data. Only Java client is maintained as part of this repository. It's best to always use newest version of clients and refer to clients individual documentation.
 
 ## Endpoints ##
 
@@ -18,7 +18,7 @@ IDs from endpoints versions are compatible, of course, because it's still the sa
 
 Data is versioned by the month it was gathered, in `2022-12` format. [Docker images](https://hub.docker.com/r/cezarykluczynski/stapi) are versioned in this maner too, as well as [[database dumps]].
 
-Current data version for stapi can be checked [here](http://stapi.co/api/v1/rest/common/dataVersion).
+Current data version for stapi can be checked [here](https://stapi.co/api/v1/rest/common/dataVersion).
 
 [[Java client]] since version `0.1.0` has a method to check data version.
 
