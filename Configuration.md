@@ -57,21 +57,6 @@ Every can be configured in a similar manner. All steps share the same properties
 ### Cache configuration
 * **cache.cachingStrategyType** - default strategy for caching read-only database queries. Possible values are **NO_CACHE**, **CACHE_ALL**, and **CACHE_FULL_ENTITIES**. The first two are self-explanatory. **CACHE_FULL_ENTITIES** will cache only results of entities retrieved by GUID. This setting will not have any effect if **etl** profile is enabled.
 
-### Actuator
-Actuator is disabled by default, but it can be enabled using following configuration:
-
-`endpoints.metrics.enabled=true`
-
-`endpoints.health.enabled=true`
-
-`endpoints.info.enabled=true`
-
-`security.user.name=USERNAME`
-
-`security.user.password=PASSWORD`
-
-USERNAME and PASSWORD should be changed to something unguessable.
-
 ### Legal documents
 Terms of service and privacy policy can be configured with properties. Both files are optional, HTML-formatter text files (without `<html>`, `<head>`, and `<body>` tags, just the formatting), that will be used on /terms-of-service and /privacy-policy pages, respectivelly.
 
