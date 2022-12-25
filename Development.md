@@ -7,7 +7,7 @@
 * Code is built with Gradle.
 
 ## Database
-STAPI was tested with Oracle Express Edition 11g, and with PostgreSQL 9.4.
+STAPI was tested with Oracle Express Edition 11g, and with PostgreSQL 9.4, and 10+. Support for Oracle was dropped in December 2022. There is no Oracle binary on classpath anymore.
 
 Database schema migrations are written using Liquibase, in a manner that _should_ allow it to be ran on any database that supports sequences. In theory, in addition to Oracle Express Edition 11g and PostgreSQL 9.4, STAPI should be possible to run with the following databases, but those were not tested yet: SQL Server, DB2, HSQLDB, H2, Firebird, and Apache Derby. As of now, there are no weird SQL tricks, just plain JPA 2.0 implemented with Hibernate. If you prefer running STAPI on any of the previously untested database, give it a shot and let others know.
 
