@@ -6,10 +6,10 @@ Client can be grabbed from [Maven Central](https://mvnrepository.com/artifact/co
 After adding client  library to a project, it can be instatiated:
 
 ```java
-StapiRestClient stapiRestClient = new StapiRestClient(null); // null when there is no need to change base URL
+StapiRestClient stapiRestClient = new StapiRestClient(); // null when there is no need to change base URL
 ```
 
-Or, if you're running a local [Docker container](https://hub.docker.com/r/cezarykluczynski/stapi), on port 8686, use:
+Or, if you're running a local [Docker container](https://hub.docker.com/r/cezarykluczynski/stapi), on port 8686 for example, use:
 ```java
 StapiRestClient stapiRestClient = new StapiRestClient("http://localhost:8686/");
 ```
@@ -33,9 +33,16 @@ Every entity has two distinct operations, one for getting list or results, and o
 Given that you execute a query for list of spacecrafts:
 ```java
 Spacecraft spacecraft = stapiRestClient.getSpacecraft();
-SpacecraftV2BaseResponse spacecraftV2BaseResponse = spacecraft.searchV2(0, 50, null, null, null, null); // starting from page 0, get 50 results
-List<SpacecraftV2Base> spacecrafts = spacecraftV2BaseResponse.getSpacecrafts(); // this will contain first page of results
-ResponsePage page = spacecraftV2BaseResponse.getPage(); // this will contain data about returned page, including whether there are more pages
+// in criteria classes, page number, page size, and sort can always be set
+// additionally, all search params for the given end can also be set
+SpacecraftV2SearchCriteria spacecraftV2SearchCriteria = new SpacecraftV2SearchCriteria();
+spacecraftV2SearchCriteria.setName("USS");
+// searches for all spacecrafts with "USS" in the name, likely to find a lot of Federation starships
+SpacecraftV2BaseResponse spacecraftV2BaseResponse = spacecraft.searchV2(spacecraftV2SearchCriteria);
+ // this will contain first page of results
+List<SpacecraftV2Base> spacecrafts = spacecraftV2BaseResponse.getSpacecrafts();
+ // this will contain data about returned page, including whether there are more pages
+ResponsePage page = spacecraftV2BaseResponse.getPage();
 ```
 If you want to query all results from a particular endpoint, be aware of the conditions on which to continue querying, and conditions on which to stop, so you have all the results you need, but you're not inside a loop. The best way would be to increment page parameter (starting at 0), while also looking at `lastPage` becoming true, which means there are no more results.
 
@@ -44,9 +51,10 @@ Once the list of spacecrafts has been queried, a single spacecraft can be grabbe
 ```java
 Spacecraft spacecraft = stapiRestClient.getSpacecraft();
 SpacecraftV2FullResponse spacecraftV2FullResponse = spacecraft.getV2("SRMA0000103444");
-spacecraftV2FullResponse.getSpacecraft(); // this get's full spacecraft data; note that this field could be null, if spacecraft is not found by UID
+ // this get's full spacecraft data; note that this field could be null, if spacecraft is not found by UID
+spacecraftV2FullResponse.getSpacecraft();
 ```
 The same concept applies to all other entities.
 
 ## See also ##
-* [[Versioning]] - understand difference between versions of endpoints, client and data
+* [[Versioning]] – understand difference between versions of endpoints, client and data
