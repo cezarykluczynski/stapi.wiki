@@ -31,18 +31,18 @@ The following profiles can be turned on and off for different effects:
 The remaining properties prefixed with `logging.` are responsible for logging levels for a various packages. The exact configuration can be found [https://github.com/cezarykluczynski/stapi/blob/master/server/src/main/resources/logback-spring.xml](here).
 
 ### Sources
-* **source.mediaWiki.memoryAlphaEn.apiUrl** - URL of Memory Alpha API, or it's local fork.
-* **source.mediaWiki.memoryBetaEn.apiUrl** - URL of Memory Beta API, or it's local fork.
+* **source.mediawiki.memoryAlphaEn.apiUrl** - URL of Memory Alpha API, or it's local fork.
+* **source.mediawiki.memoryBetaEn.apiUrl** - URL of Memory Beta API, or it's local fork.
 For the remaining properties, see [[common properties section|configuration#common-properties-for-all-mediawiki-sources]].
 * **source.genderize.apiUrl** - URL of [Genderize.io](https://genderize.io/) API.
-* **source.wordPress.starTrekCards.apiUrl* - URL of StarTrekCards.com.
+* **source.wordpress.starTrekCards.apiUrl** - URL of StarTrekCards.com.
 * **wordPress.starTrekCards.minimalInterval** - minimal interval between requests for StarTrekCards.com. Default to 3000.
 
 #### Common properties for all MediaWiki sources
 All MediaWiki sources share common properties:
 * **source.mediawiki.XXX.minimalInterval** - minimal interval of requests. Default to **auto**. Could be either **auto** or number of milliseconds. If set to **auto**, it will be 0 for local fork, and one second for Wikia's wiki.
-* **source.mediaWiki.XXX.logPostpones** - should the fact that API request was postponed be logged. Default to **false**.
-* **source.mediaWiki.XXX.intervalCalculationStrategy** - how should the interval between requests be calculated. Possible values are **FROM_BEFORE_SEND**, and **FROM_AFTER_RECEIVED**. **FROM_BEFORE_SEND** means that the interval will be calculated from before the request was send, and another request will be send, for example, 1000 milliseconds after the last one was send. **FROM_AFTER_RECEIVED** means that the interval will be calculated from after the response was received, and another request will be send, for example, 1000 milliseconds after the last response was received.
+* **source.mediawiki.XXX.logPostpones** - should the fact that API request was postponed be logged. Default to **false**.
+* **source.mediawiki.XXX.intervalCalculationStrategy** - how should the interval between requests be calculated. Possible values are **FROM_BEFORE_SEND**, and **FROM_AFTER_RECEIVED**. **FROM_BEFORE_SEND** means that the interval will be calculated from before the request was send, and another request will be send, for example, 1000 milliseconds after the last one was send. **FROM_AFTER_RECEIVED** means that the interval will be calculated from after the response was received, and another request will be send, for example, 1000 milliseconds after the last response was received.
 
 ### ETL configuration
 * **etl.enabled** - when this is set to true, ETL routines will execute the first time application is started. When this is set to false, it is assumed that the database state is right, which might or might not be true, and no ETL routines nor database migrations will be executed.
