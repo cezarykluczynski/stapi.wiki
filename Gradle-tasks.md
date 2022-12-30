@@ -26,7 +26,7 @@ docker push cezarykluczynski/stapi:2022-12
 docker push cezarykluczynski/stapi:latest
 ```
 
-## publishToSonatype
+## publish
 
 This is more of a note to myself (@cezarykluczynski) on how to publish Java clients.
 
@@ -62,12 +62,12 @@ signing.secretKeyRingFile=FULL_PATH_TO_SECRING
 
 Run gradle task:
 ```
-gradle publishToSonatype
+gradle clean publish
 ```
 
 Go to https://oss.sonatype.org/ using ossrhUsername and ossrhPassword, to the Staging Repositories section, and refresh.
 
-Make sure new client version is there in content tab.
+Pick the repository with `gradle-nexus-publish-plugin/1.1.0` user-agent, drop others. Make sure new client version is there in content tab.
 
 Click "Close" on top. Wait for evaluation to finish. Click "Release" on top.
 
