@@ -1,10 +1,11 @@
 STAPI could be run by anyone, using resources found free on the internet. Some technical knowledge is required.
 
 ## Prequisitions
-[Java 8 Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) has to be installed, and JAVA_HOME has to be set.
+* [Java 17 Development Kit](https://openjdk.org/projects/jdk/17/)
+* [PostgreSQL 15.1](https://www.postgresql.org/download/)
 
 ## Database
-In the past, STAPI was developed using Oracle DB, but since moved to Postgres 10. DB versioning is maintained using XML-based Liquibase migrations, so running with a different database shouldn't be much of an issue, but please [open an issue](https://github.com/cezarykluczynski/stapi/issues) in case of incompabilities.
+In the past, STAPI was developed using Oracle DB, but since moved to Postgres 15.1. DB versioning is maintained using XML-based Liquibase migrations, so running with a different database shouldn't be much of an issue, but please [open an issue](https://github.com/cezarykluczynski/stapi/issues) in case of incompabilities.
 
 You will need a copy of one of the tested database engines. When database engine is installed, create new database using a tool of choice, for example, SQL Developer for Oracle, or PG Admin for PostgreSQL.
 
