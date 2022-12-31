@@ -18,4 +18,3 @@
 * [[Contributing]] guidelines
 * [[Application overview]]
 * [[Versioning]]
-* [[Java migration]]
