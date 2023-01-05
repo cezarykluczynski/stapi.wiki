@@ -17,15 +17,13 @@ The following profiles can be turned on and off for different effects:
 
 ## Configuration properties
 ### Database properties
-* **stapi.datasource.main.url** - URL of database, check Spring documentation for details
-* **stapi.datasource.main.username** - database username
-* **stapi.datasource.main.password=stapi** - database password
-* **stapi.datasource.metrics.url** - URL of metrics database
-* **stapi.datasource.metrics.username** - metrics database username
-* **stapi.datasource.metrics.password=stapi** - metrics database password
+* **spring.datasource.url** - URL of database, check Spring documentation for details
+* **spring.datasource.hikari.username** - database username
+* **spring.datasource.hikari.password=stapi** - database password
+
 
 ### Logging
-* **logging.log-files-path** - subdirectory For Logs. Default to ./logs
+* **logging.file.path** - subdirectory For Logs. Default to ./logs
 * **logging.config** - location of logback config. Default to classpath:logback-spring.xml
 
 The remaining properties prefixed with `logging.` are responsible for logging levels for a various packages. The exact configuration can be found [https://github.com/cezarykluczynski/stapi/blob/master/server/src/main/resources/logback-spring.xml](here).
@@ -45,7 +43,7 @@ All MediaWiki sources share common properties:
 * **source.mediawiki.XXX.intervalCalculationStrategy** - how should the interval between requests be calculated. Possible values are **FROM_BEFORE_SEND**, and **FROM_AFTER_RECEIVED**. **FROM_BEFORE_SEND** means that the interval will be calculated from before the request was send, and another request will be send, for example, 1000 milliseconds after the last one was send. **FROM_AFTER_RECEIVED** means that the interval will be calculated from after the response was received, and another request will be send, for example, 1000 milliseconds after the last response was received.
 
 ### ETL configuration
-* **etl.enabled** - when this is set to true, ETL routines will execute the first time application is started. When this is set to false, it is assumed that the database state is right, which might or might not be true, and no ETL routines nor database migrations will be executed.
+* **spring.batch.job.enabled** - when this is set to true, ETL routines written on top of Spring Batch will execute the first time application is started, and all consecutive times, for all enabled steps. When this is set to false, no ETL routines nor database migrations will be executed.
 
 #### Steps configuration
 Every can be configured in a similar manner. All steps share the same properties:
@@ -53,9 +51,6 @@ Every can be configured in a similar manner. All steps share the same properties
 * **step.XXX.enabled=true** - whether or not this step is turned on. When step is turned off, step reader is provided with an empty list of objects to process, and, as a result, step is marked as completed immediately.
 * **step.XXX.commitInterval=50** - how ofter should the resulting entities be saved. Commit interval 1, when found, should not be changed, because steps that have it were not tested with higher intervals. Steps with commit interval higher than 1 could be tuned. 
 * **step.XXX.order=1** - order in which steps are executed. Currently not used, but validated  - no duplicated order values are allowed.
-
-### Cache configuration
-* **cache.cachingStrategyType** - default strategy for caching read-only database queries. Possible values are **NO_CACHE**, **CACHE_ALL**, and **CACHE_FULL_ENTITIES**. The first two are self-explanatory. **CACHE_FULL_ENTITIES** will cache only results of entities retrieved by GUID. This setting will not have any effect if **etl** profile is enabled.
 
 ### Legal documents
 Terms of service and privacy policy can be configured with properties. Both files are optional, HTML-formatter text files (without `<html>`, `<head>`, and `<body>` tags, just the formatting), that will be used on /terms-of-service and /privacy-policy pages, respectivelly.
