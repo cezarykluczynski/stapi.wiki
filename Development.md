@@ -2,9 +2,8 @@
 * STAPI production code is written in Java, using Spring.
 * STAPI tests are written in Groovy, using Spock.
 * ETL routines are written using Spring Batch.
-* WSDL and XSD contracts are available.
-* Swagger definitions are available.
 * Code is built with Gradle.
+* Frontend if written in Angular and TypeScript.
 
 ## Database
 STAPI was tested with Oracle Express Edition 11g, and with PostgreSQL 9.4, PostgreSQL 10, and then PostgreSQL 15.1. Support for Oracle was dropped in December 2022. There is no Oracle binary on classpath anymore.
