@@ -1,11 +1,12 @@
-STAPI is written in Java (production code) and Groovy (tests), with some frontend (around 2% of total codebase) written in TypeScript, HTML, and LESS.
+STAPI is written in Java (production code) and Groovy (tests), with some frontend (around 2% of total codebase) written in TypeScript, HTML, and SASS.
 
 ## Tech stack ##
 * Java 17
 * Gradle 7.6
 * Groovy 4.0.x
-* TypeScript 2.5.x
-* Spring Boot 2.7.x
+* Spring Boot 3.0.x
+* TypeScript 4.8.x
+* Angular 15
 * PostgreSQL 15.1
 * Semaphore 2.0
 
