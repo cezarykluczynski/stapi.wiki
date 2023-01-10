@@ -7,8 +7,11 @@ Every dump is only compatible with a specific version or versions of STAPI. Comp
 Dumps are hosted on S3 and can be downloaded directly.
 
 ### PostgreSQL
+PostgreSQL dumps compatible with PostgreSQL 15.1+:
+* [2023-01](https://s3.us-east-2.amazonaws.com/static.stapi/db_dumps/2023-01/postgres.sql) – version used for [2022-12](https://hub.docker.com/r/cezarykluczynski/stapi/tags?page=1&name=2022-12) Docker image version. Compatible with source code version 0.1.1 and up.
+
 PostgreSQL dumps compatible with PostgreSQL 10+ (they work with PostgreSQL 15.1 too):
-* [2022-12](https://s3.us-east-2.amazonaws.com/static.stapi/db_dumps/2022-12/postgres.sql) – fully polished version used for [2022-12](https://hub.docker.com/r/cezarykluczynski/stapi/tags?page=1&name=2022-12) Docker image version. Compatible with versions 0.0.13, 0.1.0, and 0.1.1.
+* [2022-12](https://s3.us-east-2.amazonaws.com/static.stapi/db_dumps/2022-12/postgres.sql) – fully polished version used for [2022-12](https://hub.docker.com/r/cezarykluczynski/stapi/tags?page=1&name=2022-12) Docker image version. Compatible with source code versions 0.0.13, 0.1.0, and 0.1.1.
 * [2022-11](https://s3.us-east-2.amazonaws.com/static.stapi/db_dumps/2022-11/postgres.sql) – a bit uncomplete, created during major 2022 update. Compatible with versions 0.0.13 and 0.1.0.
 
 ### Oracle (deprecated)
