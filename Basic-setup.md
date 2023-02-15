@@ -13,7 +13,7 @@ You will need a copy of one of the tested database engines. When database engine
 
 Once this is done, [[configure|configuration]] a datasource, a basic information of what database are you using, and where it is located. Copy sections #Database, #ETL, and #Sources, from `server/src/main/resources/application.properties` into newly created `server/src/main/resources/application-stapi-custom.properties` file, in the same directory. By default, Oracle properties are commented out, and PostgreSQL properties are active.
 
-New schema is required, called simply `stapi`.
+New schema is required, called simply `stapi`, and an additional schema `stapi_users`, because of an old migrations that are yet to be cleaned up, but this schema, once created, is not used, and can even be dropped after migrations are ran.
 
 ## Data
 When database is set, data should be loaded to the empty database. This is done automatically when application is first started and migrations are on, which it is by default. Loading data could take a couple of days, but is a one-time process.
