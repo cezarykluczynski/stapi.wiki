@@ -57,3 +57,10 @@ Terms of service and privacy policy can be configured with properties. Both file
 
 * **legal.termsOfService** - full path to terms of service.
 * **legal.privacyPolicy** - full path to privacy policy.
+
+## Configuration env variables
+Several env variables can be set. Those are mostly useful for when STAPI is deployed for [stapi.co](https://stapi.co/) domain, but can be used in other contexts.
+* **STAPI_DATA_VERSION** – set when Docker image is built. It's the version of data to be downloaded from AWS. Format is: `2023-02`. In a built image it's responsible for displaying on the main page the month in which currently served data was gathered.
+* **STAPI_TOS_AND_PP** – whether to show site's privacy policy and TOS in footer. Only really required for stapi.co. Value could be `true` to include them, and anything else to not include them.
+* **STAPI_CANONICAL_DOMAIN** – only requests to this one domain will be accepted, and other's rejected. Prevents people from pointing their domains to server on which STAPI runs. 
+* **STAPI_UPGRADE_INSECURE_REQUESTS** – whether to respect [Upgrade-Insecure-Requests](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Upgrade-Insecure-Requests) header. If value is set to `true`, any request to `http://stapi.co/some-url` will be redirected to `https://stapi.co/some-url`. Setting to other value will ignore this header and perform no action based on it's value.
