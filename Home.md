@@ -6,7 +6,7 @@
 ## Run own instance of STAPI
 * [[Basic setup]] – minimum to get development started
 * [[Development]] – how to run STAPI locally
-* [[Configuration]] – what could be configured using properties
+* [[Configuration]] – what could be configured using properties and env variables
 * [[Database dumps]] – latest data downloads
 
 ## Other technical aspects
