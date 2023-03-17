@@ -1,11 +1,11 @@
 Contributing to STAPI mainly involves writing new code, fixing the existing code, testing and reporting bugs, and proofreading.
 
 ## Writing code and fixing bugs
-STAPI is written in Java, with tests written in Groovy. Some degree of knowledge of those two languages is therefore a must for anyone who wishes to contribute code to STAPI itself. People working in other languages, can still contribute new client libraries.
+STAPI is written in Java, with tests written in Groovy. Some degree of knowledge of those two languages is therefore a must for anyone who wishes to contribute code to STAPI itself. People working in other languages, can still contribute new client libraries. [Swagger editor with STAPI specs loaded](https://editor.swagger.io/?url=https://stapi.co/api/v1/rest/common/download/stapi.yaml) offers a good starting point in this regard.
 
-Please note that tests are required for every piece of code. Pull requests won't be accepted until code is covered with tests.
+Please note that tests are required for every piece of code. Pull requests won't be accepted until code is covered with some degree of tests.
 
-There are tests in the project already. There is also Checkstyle, SpotBugs, and CodeNarc. Code contributed should comply to rules enforced by those tools. It should build on the [CI](https://semaphoreci.com/cezarykluczynski/stapi), too.
+There are tests in the project already. There is also Checkstyle, SpotBugs, and CodeNarc for static code analysis. Code contributed should comply to rules enforced by those tools. It should build on the [CI](https://cezarykluczynski.semaphoreci.com/projects/stapi), too.
 
 ## Testing and reporting bugs
 In theory, STAPI has a number of integration tests than guards every endpoint, so data can be obtained from it. Bugs can happen and will happen, however, so every manual test is welcomed. Any bug found can be reported using [GitHub issues](https://github.com/cezarykluczynski/stapi/issues).
