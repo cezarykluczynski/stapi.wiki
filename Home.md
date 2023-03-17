@@ -10,7 +10,6 @@
 * [[Database dumps]] – latest data downloads
 
 ## Other technical aspects
-* [[Deployment to Tomcat]] – how to deploy to Tomcat
 * [[Gradle tasks]] – custom Gradle task list
 * [Docker](https://hub.docker.com/r/cezarykluczynski/stapi) – how to run STAPI as a Docker container
 
